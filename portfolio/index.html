@@ -117,6 +117,7 @@ h2{font-size:clamp(2.4rem,7vw,4.6rem)}
 /* ---------- Contato ---------- */
 .contact{padding-block:clamp(56px,9vw,104px)}
 .contact h2{margin-bottom:24px}
+@media (min-width:861px){.contact h2 br{display:none}}
 .contact p{max-width:520px;margin-bottom:28px}
 .mail{display:inline-block;font-family:var(--display);font-weight:800;font-size:clamp(1.2rem,3.6vw,2.2rem);border-bottom:3px solid var(--mid);margin-bottom:32px;word-break:break-all}
 .mail:hover{color:var(--purple)}
@@ -215,11 +216,11 @@ footer{background:var(--ink);color:#fff;padding-block:22px}
       <div class="row">
         <div><span class="num">02</span><span class="label">O que faço</span></div>
         <div>
-          <p>Desde 2024 desenvolvo meu TCC, o DivulgaMap, um aplicativo mobile para empresas de Taquara/RS, feito sozinha. Também desenho interfaces no Figma e as transformo em sites.</p>
+          <p>Desde 2024 desenvolvo meu TCC, o DivulgaMap, um aplicativo mobile para empresas de Taquara/RS, feito sozinha. Também desenho interfaces no Figma e as transformo em sites. No curso, também estudei manutenção de microcomputadores e já fiz a limpeza preventiva do meu notebook.</p>
           <dl class="kv" style="margin-top:18px">
-            <dt>Desenvolvimento</dt><dd>JavaScript e Java (básico a intermediário), React Native, Node.js, PostgreSQL e C (básico), Express, API REST, JWT</dd>
-            <dt>Interface</dt><dd>Figma, protótipos, landing pages, HTML, CSS, noções de UI/UX</dd>
-            <dt>Ferramentas</dt><dd>Git e GitHub</dd>
+            <dt>Desenvolvimento</dt><dd>JavaScript e Java (básico a intermediário), C (básico), React Native, Node.js, Express e PostgreSQL (básico), modelagem de banco de dados, API REST, JWT</dd>
+            <dt>Interface</dt><dd>Figma, UI/UX, protótipos, landing pages, HTML e CSS</dd>
+            <dt>Ferramentas</dt><dd>Git e GitHub, Trello, Kanban, CapCut e IAs (Claude, Gemini e DeepSeek)</dd>
           </dl>
         </div>
       </div>
@@ -254,7 +255,7 @@ footer{background:var(--ink);color:#fff;padding-block:22px}
 
           <article class="proj" data-cat="dev">
             <span class="n">01</span>
-            <div class="main"><h3>DivulgaMap</h3><p>App mobile para Android que mostra no mapa as ofertas de empresas de Taquara/RS, com preço, validade e regras de cada oferta e o perfil de quem divulga. TCC individual. A demonstração em vídeo usa dados simulados.</p></div>
+            <div class="main"><h3>DivulgaMap</h3><p>App mobile para Android que mostra no mapa as ofertas de empresas de Taquara/RS, com preço, validade e regras de cada oferta e o perfil de quem divulga. TCC individual, em desenvolvimento. A demonstração em vídeo usa dados simulados.</p></div>
             <div class="tech"><small>Desenvolvimento</small>React Native, Node.js, Express, JWT, PostgreSQL</div>
             <div class="shot"><img src="img/divulgamap.jpg" alt="Telas do DivulgaMap" onerror="this.parentNode.remove()"></div>
             <div class="go"><a href="https://lotth00-divulgamap-site.vercel.app/" target="_blank" rel="noopener">Ver demonstração ↗</a></div>
@@ -351,7 +352,12 @@ footer{background:var(--ink);color:#fff;padding-block:22px}
     <section class="path light" id="eventos">
       <div class="wrap">
         <h2>Eventos</h2>
-        <div class="boxes three">
+        <div class="boxes">
+          <div class="box">
+            <span class="year">2026</span>
+            <h3>Hackathon Ecovalor | ESG Now</h3>
+            <p>Hackathon de 8 horas, em equipe, com projetos de sustentabilidade e ESG.</p>
+          </div>
           <div class="box">
             <span class="year">2026</span>
             <h3>Hacktime (Faccat)</h3>
@@ -373,7 +379,7 @@ footer{background:var(--ink);color:#fff;padding-block:22px}
 
     <!-- ===== CONTATO ===== -->
     <section class="contact wrap" id="contato">
-      <h2>Vamos<br>conversar</h2>
+      <h2>Vamos<span> </span><br>conversar</h2>
       <p>Busco um estágio para aprender e contribuir em projetos reais. Fico à disposição para conversar.</p>
       <div class="info">
         <a class="mail" href="mailto:altenhofen.loth@gmail.com">altenhofen.loth@gmail.com</a>
@@ -412,12 +418,12 @@ var EN = {
  "Informações": "Details",
  "Sou estudante do Curso Técnico em Informática na ETE Monteiro Lobato (CIMOL), em Taquara/RS, com estágio obrigatório a cumprir para concluir o curso.": "I'm a student in the Technical Course in Computing at ETE Monteiro Lobato (CIMOL), in Taquara, RS, Brazil, with a mandatory internship still to complete before I finish the course.",
  "Gosto de aprender na prática e de trabalhar em equipe, como no hackathon Hacktime, da Faccat. Busco um estágio para evoluir em projetos reais.": "I like learning by doing and working in a team, as I did at the Hacktime hackathon by Faccat. I'm looking for an internship to grow on real projects.",
- "Desde 2024 desenvolvo meu TCC, o DivulgaMap, um aplicativo mobile para empresas de Taquara/RS, feito sozinha. Também desenho interfaces no Figma e as transformo em sites.": "Since 2024 I've been building my capstone project (TCC), DivulgaMap, a mobile app for businesses in Taquara, RS, made solo. I also design interfaces in Figma and turn them into websites.",
+ "Desde 2024 desenvolvo meu TCC, o DivulgaMap, um aplicativo mobile para empresas de Taquara/RS, feito sozinha. Também desenho interfaces no Figma e as transformo em sites. No curso, também estudei manutenção de microcomputadores e já fiz a limpeza preventiva do meu notebook.": "Since 2024 I've been building my capstone project (TCC), DivulgaMap, a mobile app for businesses in Taquara, RS, made solo. I also design interfaces in Figma and turn them into websites. In my course I also studied computer maintenance, and I've done preventive cleaning on my own laptop.",
  "Desenvolvimento": "Development",
- "JavaScript e Java (básico a intermediário), React Native, Node.js, PostgreSQL e C (básico), Express, API REST, JWT": "JavaScript and Java (basic to intermediate), React Native, Node.js, PostgreSQL and C (basic), Express, REST API, JWT",
- "Figma, protótipos, landing pages, HTML, CSS, noções de UI/UX": "Figma, prototypes, landing pages, HTML, CSS, UI/UX basics",
+ "JavaScript e Java (básico a intermediário), C (básico), React Native, Node.js, Express e PostgreSQL (básico), modelagem de banco de dados, API REST, JWT": "JavaScript and Java (basic to intermediate), C (basic), React Native, Node.js, Express and PostgreSQL (basic), database modeling, REST API, JWT",
+ "Figma, UI/UX, protótipos, landing pages, HTML e CSS": "Figma, UI/UX, prototypes, landing pages, HTML and CSS",
  "Ferramentas": "Tools",
- "Git e GitHub": "Git and GitHub",
+ "Git e GitHub, Trello, Kanban, CapCut e IAs (Claude, Gemini e DeepSeek)": "Git and GitHub, Trello, Kanban, CapCut and AI tools (Claude, Gemini and DeepSeek)",
  "Técnico em Informática integrado ao ensino médio, ETE Monteiro Lobato (CIMOL), desde 2024": "Technical course in computing integrated with high school, ETE Monteiro Lobato (CIMOL), since 2024",
  "Disponibilidade": "Availability",
  "Manhã ou tarde, até 6h por dia, a partir de dezembro de 2026": "Mornings or afternoons, up to 6 hours a day, from December 2026",
@@ -426,7 +432,7 @@ var EN = {
  "Local": "Location",
  "Taquara, RS": "Taquara, RS, Brazil",
  "Todos": "All",
- "App mobile para Android que mostra no mapa as ofertas de empresas de Taquara/RS, com preço, validade e regras de cada oferta e o perfil de quem divulga. TCC individual. A demonstração em vídeo usa dados simulados.": "Android mobile app that shows offers from businesses in Taquara, RS on a map, with the price, validity and rules of each offer and the profile of the business that posts it. Solo capstone project. The video demo uses simulated data.",
+ "App mobile para Android que mostra no mapa as ofertas de empresas de Taquara/RS, com preço, validade e regras de cada oferta e o perfil de quem divulga. TCC individual, em desenvolvimento. A demonstração em vídeo usa dados simulados.": "Android mobile app that shows offers from businesses in Taquara, RS on a map, with the price, validity and rules of each offer and the profile of the business that posts it. Solo capstone project, in progress. The video demo uses simulated data.",
  "Ver demonstração ↗": "Watch demo ↗",
  "Site de e-commerce de vestidos, desenvolvido a partir do design feito no Figma.": "Dress e-commerce website, built from the design I made in Figma.",
  "Aplicação de filmes": "Movies app",
@@ -445,6 +451,7 @@ var EN = {
  "Dez 2026": "Dec 2026",
  "Aulas concluídas e estágio obrigatório": "Classes finished and mandatory internship",
  "Fim das aulas e início da disponibilidade para estágio, que é obrigatório para a conclusão do curso. Conclusão prevista em julho de 2027.": "Classes end and I become available for the internship, which is required to complete the course. Expected graduation in July 2027.",
+ "Hackathon de 8 horas, em equipe, com projetos de sustentabilidade e ESG.": "8-hour team hackathon with sustainability and ESG projects.",
  "Hackathon de 2 dias, em equipe. Desenvolvemos uma aplicação para apoiar o RH na organização e classificação de denúncias, atendendo à exigência legal de um canal de denúncias nas empresas.": "2-day team hackathon. We built an application to help HR organize and classify reports, meeting the legal requirement for a reporting channel in companies.",
  "Visita técnica com o curso.": "Technical visit with my course.",
  "Palestras e networking com profissionais de tecnologia.": "Talks and networking with technology professionals.",
